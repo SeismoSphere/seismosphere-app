@@ -313,14 +313,14 @@ export default function Home() {
                 </h2>
 
                 <label className="flex items-center gap-2 text-sm text-slate-200">
-                  <span className="font-medium text-slate-300">Filter cluster</span>
+                  <span className="font-medium text-slate-300">Cluster Filter</span>
                   <select
                     value={noiseMode}
                     onChange={(event) => setNoiseMode(event.target.value as NoiseMode)}
                     className="rounded-xl border border-sky-500/40 bg-[#0b1d2d] px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-sky-400"
                   >
-                    <option value="without-noise">Tanpa noise</option>
-                    <option value="with-noise">Dengan noise</option>
+                    <option value="without-noise">With Noise</option>
+                    <option value="with-noise">Without Noise</option>
                   </select>
                 </label>
               </div>
